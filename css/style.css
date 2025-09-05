@@ -1,0 +1,62 @@
+/* #navbar li a.active {
+    color: #1f2937; 
+   
+}
+
+#navbar li a{
+    position: relative;
+}
+
+
+#navbar li a.active::after{
+    content: '';
+    display: block;
+    width: 30%;
+    height: 2px;
+    background-color: #1f2937;
+    position:absolute;
+    bottom: -4px;
+    left: 20px;
+} */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.icon {
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Pulse underline animation */
+@keyframes pulse-bg {
+  0%, 100% { opacity: 0.6; transform: scaleX(1); }
+  50% { opacity: 1; transform: scaleX(1.2); }
+}
+
+h2 span {
+  animation: pulse-bg 2s infinite;
+}
+
+.floating {
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+
+.clip-slope {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 80%);
+    /* 0 80% = bottom left higher than bottom right */
+  }

@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <title>Responsive Navbar</title>
+</head>
+<body>
+  <!-- Header -->
+  <header id="header" class="flex items-center justify-between px-4 py-3 bg-[#5457db]">
+    <!-- Logo -->
+    <a href="index.html" aria-label="Home">
+      <img src="assets/logo/Logo.svg" alt="Your Brand Logo" />
+    </a>
+
+    <!-- Desktop Navbar -->
+    <nav class="hidden md:flex">
+      <ul id="navbar" class="flex items-center justify-center gap-6 text-white font-semibold">
+        <li><a href="index.html" class="active hover:text-gray-800 transition">Solution</a></li>
+        <li><a href="product.html" class="hover:text-gray-800 transition">Product</a></li>
+        <li><a href="about.html" class="hover:text-gray-800 transition">About</a></li>
+        <li><a href="contact.html" class="hover:text-gray-800 transition">Contact</a></li>
+        <li>
+          <a href="#" class="bg-white text-black rounded-md px-4 py-2 hover:bg-gray-200 transition">
+            Login
+          </a>
+        </li>
+        <li><a href="#" class="hover:text-gray-800 transition">SignUp</a></li>
+      </ul>
+    </nav>
+
+    <!-- Mobile Hamburger -->
+    <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+      ☰
+    </button>
+  </header>
+
+  <!-- Sidebar -->
+<aside
+  id="sidebar"
+  class="fixed top-0 left-0 w-64 h-full bg-white shadow-lg text-black transform -translate-x-full transition-transform duration-300 ease-in-out z-50"
+>
+  <div class="flex justify-end p-4">
+    <button id="close-btn" class="text-2xl border rounded-full shadow px-2 border-none">&times;</button>
+  </div>
+
+  <ul class="flex flex-col gap-6 px-6 font-semibold">
+    <div class="flex items-center gap-2">
+      <img src="assets/logo/logo2.svg" alt="Your Brand Logo" class="h-10">
+    </div>
+    <li><a href="index.html" class="hover:text-[#5457db] no-underline">Solution</a></li>
+    <li><a href="product.html" class="hover:text-[#5457db] no-underline">Product</a></li>
+    <li><a href="about.html" class="hover:text-[#5457db] no-underline">About</a></li>
+    <li><a href="contact.html" class="hover:text-[#5457db] no-underline">Contact</a></li>
+    <li><a href="#" class="text-[#5457db] font-medium no-underline">Login</a></li>
+    <li><a href="#" class="hover:text-[#5457db] no-underline">SignUp</a></li>
+  </ul>
+</aside>
+
+<!-- Hero Section -->
+<section class="relative bg-[#5457db] text-white overflow-hidden -mt-px">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center px-6 md:px-12 py-20 gap-18">
+    
+    <!-- Left Text Content -->
+    <div class="flex-1 text-center md:text-left">
+      <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-4">
+        SaaS Delivery <br> Management <br> Software
+      </h1>
+      <p class="text-white/80 mb-8">
+        Track and Optimize routes in real-time
+      </p>
+
+      <!-- Buttons -->
+    <div class="grid grid-cols-2 gap-4 max-w-md">
+        <!-- Get Started -->
+        <button class="bg-white text-[#5a57db] font-semibold px-6 py-3 rounded-lg shadow hover:bg-gray-100 w-fit">
+          Get Started
+        </button>
+
+        <!-- Watch How It Works -->
+        <button class="flex items-center gap-3 text-white/90 hover:text-white w-fit">
+          <img src="assets/icons/Play.svg" alt="Play Icon">
+          <span class="font-medium">Watch how it works</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Image (Single Image + Dots Overlay) -->
+    <div class="flex-1 flex justify-center relative">
+      <!-- Main Hero Image -->
+      <img src="assets/images/banner-desktop.png" alt="Hero Graphic" class="max-w-sm md:max-w-md lg:max-w-lg relative z-10">
+      
+      <!-- Dots Overlay -->
+      <img src="assets/images/dots1.png" alt="Decorative Dots"
+           class="absolute -top-6 -left-0 w-20 md:w-28 opacity-80 z-0">
+    </div>
+  </div>
+
+  <!-- Slanted Divider -->
+  <div class="absolute bottom-0 left-0 right-0 border-none">
+    <svg class="w-full h-16 md:h-24 text-white border-none" preserveAspectRatio="none" viewBox="0 0 100 100">
+      <polygon fill="currentColor" points="0,100 100,0 100,100"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Trusted By Section -->
+<section class="bg-white py-10">
+
+    <div class="flex flex-wrap justify-center items-center gap-10 md:gap-16">
+      <!-- Puma -->
+      <img src="assets/brands/puma.png" alt="Puma" class="h-12 md:h-14 object-contain">
+
+      <!-- Nykaa -->
+      <img src="assets/brands/nykaa.png" alt="Nykaa" class="h-12 md:h-14 object-contain">
+
+      <!-- 1mg -->
+      <img src="assets/brands/1mg.png" alt="1mg" class="h-12 md:h-14 object-contain">
+
+      <!-- PharmEasy -->
+      <img src="assets/brands/pharmeasy.png" alt="PharmEasy" class="h-12 md:h-14 object-contain">
+
+      <!-- Bewakoof -->
+      <img src="assets/brands/bewakoof.png" alt="Bewakoof" class="h-12 md:h-14 object-contain">
+    </div>
+  </div>
+</section>
+
+
+
+<section class="text-center px-4 py-12 bg-white">
+  <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12 relative inline-block">
+    Solution for Every Delivery
+    <span class="block w-20 h-1 bg-blue-500 mt-3 mx-auto rounded-full"></span>
+  </h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+    
+    <!-- Food Card -->
+    <div class="delivery-card bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-[#e6e7e7]">
+      <img src="assets/icons/Food.svg" alt="Food" class="icon mb-4 w-16 h-16 mx-auto">
+      <h3 class="font-semibold text-lg mb-2 text-gray-800">Food</h3>
+      <p class="text-gray-500 text-sm">Leverage Agile Frameworks. Provide a robust synopsis high level overview.</p>
+    </div>
+
+    <!-- Grocery Card (with bottom border #827fe1) -->
+    <div class="delivery-card bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-[#e6e7e7] border-b-[4px] border-b-[#827fe1]">
+      <img src="assets/icons/Grocery.svg" alt="Grocery" class="icon mb-4 w-16 h-16 mx-auto">
+      <h3 class="font-semibold text-lg mb-2 text-gray-800">Grocery</h3>
+      <p class="text-gray-500 text-sm">Bring to the table win-win survival strategies to ensure proactive dominations.</p>
+    </div>
+
+    <!-- Courier Card -->
+    <div class="delivery-card bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-[#e6e7e7]">
+      <img src="assets/icons/Courier.svg" alt="Courier" class="icon mb-4 w-16 h-16 mx-auto">
+      <h3 class="font-semibold text-lg mb-2 text-gray-800">Courier</h3>
+      <p class="text-gray-500 text-sm">Organically grows the hollis world view of disrupted innovation via workplace.</p>
+    </div>
+
+    <!-- Logistics Card -->
+    <div class="delivery-card bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-[#e6e7e7]">
+      <img src="assets/icons/Logistics.svg" alt="Logistics" class="icon mb-4 w-16 h-16 mx-auto">
+      <h3 class="font-semibold text-lg mb-2 text-gray-800">Logistics</h3>
+      <p class="text-gray-500 text-sm">Nanotechnology immerses along the information highway will close the loop.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="relative bg-indigo-50 py-20 [clip-path:polygon(0_0,100%_0,100%_100%,0_100%)]">
+  <!-- Sloped top -->
+   <div class="absolute top-0 left-0 right-0 border-none">
+  <svg class="w-full h-40 md:h-56 text-white border-none" preserveAspectRatio="none" viewBox="0 0 100 100">
+    <!-- Steeper slope -->
+     
+    <polygon fill="currentColor" points="0,0 100,0 0,100"/>
+  </svg>
+</div>
+
+  <div class="container mx-auto text-center relative z-10 py-30">
+    <!-- Heading -->
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Delivery business interfaces</h2>
+    
+    <!-- Buttons -->
+    <div class="flex justify-center gap-4 mb-12 relative">
+      <!-- Dashboard Button (Active) -->
+      <div class="relative">
+        <button class="flex items-center gap-2 bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition font-semibold">
+          <img src="assets/icons/trend-up-svgrepo-com.svg" alt="Dashboard Icon" class="h-5 w-5">
+          Dashboard
+        </button>
+        <!-- Downward pointer -->
+        <div class="absolute left-1/2 -translate-x-1/2 w-0 h-0 border-l-8 border-r-8 border-t-8 border-transparent border-t-indigo-600"></div>
+      </div>
+
+      <!-- Customer App Button -->
+      <button class="flex items-center gap-2 bg-white border border-indigo-600 px-6 py-2 rounded-lg hover:bg-indigo-50 transition text-indigo-600 font-semibold">
+        <img src="assets/icons/layers-svgrepo-com.svg" alt="Customer App Icon" class="h-5 w-5">
+        Customer App
+      </button>
+
+      <!-- Agent App Button -->
+      <button class="flex items-center gap-2 bg-white border border-indigo-600 px-6 py-2 rounded-lg hover:bg-indigo-50 transition text-indigo-600 font-semibold">
+        <img src="assets/icons/play-store-svgrepo-com.svg" alt="Agent App Icon" class="h-5 w-5">
+        Agent App
+      </button>
+    </div>
+    
+    <!-- Dashboard Mockup -->
+    <div class="relative w-full max-w-4xl mx-auto">
+      <img src="assets/images/dashboard.png" alt="Dashboard Mockup" class="w-full rounded-xl shadow-xl">
+    </div>
+  </div>
+
+  
+</section>
+
+  <!-- Section 2: Real Time Tracking Features -->
+<section class="relative bg-indigo-600 text-white py-20 ">
+  <!-- Sloped top -->
+  <div class="absolute top-0 left-0 right-0 border-none">
+    <svg class="w-full h-16 md:h-24 text-white border-none" preserveAspectRatio="none" viewBox="0 0 100 100">
+      <polygon fill="#eef2ff" points="0,0 100,0 0,100"/>
+      <polygon fill="#4f39f6" points="0,100 100,0 100,100"/>
+    </svg>
+  </div>
+
+  <!-- Content -->
+  <div class="container mx-auto text-center text-white relative">
+      <h2 class="text-3xl md:text-4xl font-bold mt-3">All in one platform for </h2>
+      <h2 class="text-3xl md:text-4xl font-bold mb-12">final mile delivery solutions </h2>
+      
+      <div class="relative grid md:grid-cols-3 gap-8 py-20">
+        
+        <!-- Curves between logos -->
+        <!-- <svg class="absolute top-1 -left-10 w-full h-40 pointer-events-none" viewBox="0 0 1000 200" preserveAspectRatio="none">
+          
+          <path d="M 200 150 Q 350 20, 500 150"
+                stroke="white"
+                stroke-dasharray="6,10"
+                stroke-width="2"
+                fill="none"/>
+          <path d="M 500 150 Q 650 280, 800 150"
+                stroke="white"
+                stroke-dasharray="6,10"
+                stroke-width="2"
+                fill="none"/>
+        </svg> -->
+
+        <!-- Feature 1 -->
+        <div class="p-6 relative z-10">
+          <img src="assets/icons/real-time.svg" alt="real-time-tracking" class="w-16 h-16 mb-4 mx-auto">
+          <h3 class="text-xl font-semibold mb-2">Real Time Tracking</h3>
+          <p>By adopting smart delivery tracking software that helps delivery management flow faster.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="p-6 relative z-10">
+          <img src="assets/icons/delivery.svg" alt="delivery" class="w-16 h-16 mb-4 mx-auto">
+          <h3 class="text-xl font-semibold mb-2">Optimized Delivery</h3>
+          <p>Ensure seamless and efficient delivery scheduling with automated route optimization.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="p-6 relative z-10">
+          <img src="assets/icons/bell.svg" alt="alerts" class="w-16 h-16 mb-4 mx-auto">
+          <h3 class="text-xl font-semibold mb-2">Instant Alerts</h3>
+          <p>Stay updated with live alerts and notifications throughout the delivery journey.</p>
+        </div>
+
+      </div>
+  </div>
+
+  <!-- Sloped bottom -->
+  <div class="absolute bottom-0 left-0 right-0">
+  <svg class="w-full h-20 md:h-28" preserveAspectRatio="none" viewBox="0 0 100 100">
+    <defs>
+      <linearGradient id="slopeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#ccedf6" />
+        <stop offset="100%" stop-color="#e9edf4" />
+      </linearGradient>
+    </defs>
+    <polygon fill="url(#slopeGradient)" points="0,90 100,0 100,100 0,100" />
+  </svg>
+</div>
+
+</section>
+
+
+
+<section class="w-full bg-gradient-to-r from-[#ccedf6] to-[#e9edf4] py-20">
+  <div class="max-w-3xl mx-auto">
+    <!-- Top: Icon + Heading OUTSIDE box -->
+    <div class="text-center mb-12">
+      <div class="flex justify-center mb-4">
+        <img src="assets/icons/question-mark.svg" alt="FAQ Icon" class="w-14 h-14 drop-shadow-md">
+      </div>
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-800">Frequently Asked Questions</h1>
+      <div class="h-1 w-24 bg-purple-500 rounded-full mx-auto mt-3"></div>
+    </div>
+
+    <!-- White FAQ Box -->
+    <div class="bg-white rounded-xl shadow-2xl overflow-hidden divide-y divide-gray-200">
+      
+      <!-- FAQ Item -->
+      <div class="faq-item p-6 hover:bg-gray-50 transition">
+        <div class="flex items-center cursor-pointer gap-4" data-id="faq1">
+          <span class="faq-icon text-2xl text-red-500 font-bold transform transition-transform duration-300">
+            &times;
+          </span>
+          <h3 class="text-lg md:text-xl font-semibold text-gray-800 flex-1">
+            What is SaaS ?
+          </h3>
+        </div>
+        <div class="faq-content mt-4 text-gray-600 leading-relaxed max-h-96 overflow-hidden transition-all duration-500 ease-in-out">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem quasi consequuntur mollitia eos, voluptates iste? Beatae, vel error! Voluptatibus deserunt ea iste veniam repudiandae atque voluptatem pariatur.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="faq-item p-6 hover:bg-gray-50 transition">
+        <div class="flex items-center cursor-pointer gap-4" data-id="faq2">
+          <span class="faq-icon text-2xl text-blue-500 font-bold transform transition-transform duration-300">
+            +
+          </span>
+          <h3 class="text-lg md:text-xl font-semibold text-gray-800 flex-1">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, maiores. ?
+          </h3>
+        </div>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita quos nisi, repellendus animi modi magnam, minus recusandae dolor ex rem facilis non? Laboriosam, velit? Dolores natus officia, quasi provident obcaecati.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="faq-item p-6 hover:bg-gray-50 transition">
+        <div class="flex items-center cursor-pointer gap-4" data-id="faq3">
+          <span class="faq-icon text-2xl text-blue-500 font-bold transform transition-transform duration-300">
+            +
+          </span>
+          <h3 class="text-lg md:text-xl font-semibold text-gray-800 flex-1">
+            Lorem ipsum dolor sit amet consectetur.
+          </h3>
+        </div>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos aut assumenda, dolorem reiciendis illum ipsum! Doloremque laudantium, ad dicta nihil animi provident fuga voluptatum, omnis consectetur dolore.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="faq-item p-6 hover:bg-gray-50 transition">
+        <div class="flex items-center cursor-pointer gap-4" data-id="faq4">
+          <span class="faq-icon text-2xl text-blue-500 font-bold transform transition-transform duration-300">
+            +
+          </span>
+          <h3 class="text-lg md:text-xl font-semibold text-gray-800 flex-1">
+            Lorem ipsum dolor sit amet consectetur adipisicing.
+          </h3>
+        </div>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, magnam? Consectetur, dolores.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- what make us different -->
+
+
+<!-- Wrapper -->
+<div class="relative">
+
+  <!-- First Section -->
+  <section class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center md:items-start gap-10">
+    <!-- Left Image -->
+    <div class="w-full md:w-1/2 flex justify-center md:justify-start">
+      <img src="assets/images/building.png" alt="Building" class="w-full h-auto rounded-xl shadow-lg">
+    </div>
+
+    <!-- Right Content -->
+    <div class="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left mt-10 md:mt-0">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">What makes us different</h2>
+      <p class="text-gray-700 mb-8 max-w-md">
+        Our platform is designed to streamline your delivery operations, enhance customer satisfaction, and boost your bottom line.
+      </p>
+    </div>
+  </section>
+
+  <!-- Second Section (floating cards over first on large, stacked below on small) -->
+  <section
+    class="relative md:absolute inset-x-0 md:top-1/2 md:transform md:-translate-y-1/2 z-20 px-4 sm:px-6 md:px-10 
+           bg-white/70 backdrop-blur-md w-full md:w-[70%] mx-auto py-10 rounded-xl shadow-lg">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 md:gap-4">
+      
+      <!-- Card 1 -->
+      <div class="rounded-xl p-6 hover:bg-gray-50 transition">
+        <img src="assets/icons/Suitcase.svg" alt="icon" class="w-10 h-10 mb-4">
+        <h3 class="text-lg font-semibold mb-2">Experienced</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Odio velit commodi sunt culpa quia qui soluta consequuntur!
+        </p>
+        <a href="#" class="text-blue-600 font-medium hover:underline">Learn more</a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="rounded-xl p-6 hover:bg-gray-50 transition">
+        <img src="assets/icons/competitive-price.svg" alt="icon" class="w-10 h-10 mb-4">
+        <h3 class="text-lg font-semibold mb-2">Competitive Price</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis.
+        </p>
+        <a href="#" class="text-blue-600 font-medium hover:underline">Learn more</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="rounded-xl p-6 hover:bg-gray-50 transition">
+        <img src="assets/icons/on-time.svg" alt="icon" class="w-10 h-10 mb-4">
+        <h3 class="text-lg font-semibold mb-2">On Time</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis.
+        </p>
+        <a href="#" class="text-blue-600 font-medium hover:underline">Learn more</a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="rounded-xl p-6 hover:bg-gray-50 transition">
+        <img src="assets/icons/best-material.svg" alt="icon" class="w-10 h-10 mb-4">
+        <h3 class="text-lg font-semibold mb-2">Best Material</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis.
+        </p>
+        <a href="#" class="text-blue-600 font-medium hover:underline">Learn more</a>
+      </div>
+
+    </div>
+    
+  </section>
+</div>
+
+
+
+
+<!-- pricing section -->
+<section class="bg-gray-50 p-8">
+  
+    <div class="max-w-7xl mx-auto">
+      
+        <div class="flex flex-col lg:flex-row items-center justify-center gap-6">
+            
+            <!-- Card 1 - Career Report -->
+            <div class="bg-white rounded-lg shadow-lg p-6 border-2 border-indigo-200 max-w-sm w-full card-hover side-card floating" style="animation-delay: 0s;">
+                <div class="text-center">
+                    <div class="bg-indigo-100 text-indigo-700 px-4 py-1 rounded text-xl font-bold mb-6 inline-block">
+                        BASIC PLAN
+                    </div>
+                    
+                    <div class="mb-4">
+                        <span class="text-3xl font-bold text-gray-400 line-through">1999</span>
+                        <span class="text-lg text-gray-400">₹</span>
+                    </div>
+                    
+                    <div class="bg-red-400 text-white px-3 py-1 rounded text-sm font-bold mb-6 inline-block">
+                        50% off
+                    </div>
+                    
+                    <div class="bg-indigo-600 text-white px-6 py-4 rounded-lg mb-8">
+                        <span class="text-3xl font-bold">999</span>
+                        <span class="text-lg">₹</span>
+                    </div>
+                    
+                    <div class="space-y-4 mb-8 text-left text-gray-700">
+                        <!-- Feature List -->
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/brain.svg" alt="brain" class="w-5 h-5 mr-3">
+                            <span> Real-Time Delivery Tracking</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/clock.svg" alt="clock" class="w-5 h-5 mr-3">
+                            <span> Basic Route Optimization</span>
+                        </div>
+                        <div class="flex items-center text-sm border-b border-gray-200 pb-2">
+                            <img src="assets/icons/book.svg" alt="book" class="w-5 h-5 mr-3">
+                            <span>Dashboard Access for Admin</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full border-2 border-indigo-400 text-indigo-700 py-2 px-4 rounded font-bold hover:bg-indigo-50 transition duration-200">
+                        GET STARTED »
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2 - Recommended Plan (MIDDLE) -->
+            <div class="bg-indigo-600 rounded-lg shadow-xl p-6 border-2 border-indigo-600 max-w-sm w-full card-hover middle-card pulse-glow floating text-white" style="animation-delay: 0.3s;">
+                <div class="text-center">
+                    <div class="bg-indigo-100 text-indigo-700 px-4 py-1 rounded text-xs font-bold mb-6 inline-block">
+                        RECOMMENDED PLAN
+                    </div>
+                    
+                    <div class="mb-4">
+                        <span class="text-3xl font-bold text-gray-300 line-through">5,999</span>
+                        <span class="text-lg text-gray-300">₹</span>
+                    </div>
+                    
+                    <div class="bg-red-500 text-white px-3 py-1 rounded text-sm font-bold mb-6 inline-block">
+                        16% off
+                    </div>
+                    
+                    <div class="bg-white text-indigo-600 px-6 py-4 rounded-lg mb-8">
+                        <span class="text-3xl font-bold">4,999</span>
+                        <span class="text-lg">₹</span>
+                    </div>
+                    
+                    <div class="space-y-4 mb-8 text-left text-white">
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/brain.svg" alt="brain" class="w-5 h-5 mr-3">
+                            <span> Everything in Basic Plan</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/clock.svg" alt="clock" class="w-5 h-5 mr-3">
+                            <span> Advanced Route OptimizationT</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/video.svg" alt="video" class="w-5 h-5 mr-3">
+                            <span> Customer App Access</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/video.svg" alt="video" class="w-5 h-5 mr-3">
+                            <span> Delivery Analytics & Reports</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full border-2 border-white text-white py-2 px-4 rounded font-bold hover:bg-indigo-700 transition duration-200">
+                        GET STARTED »
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 3 - Most Popular Career Plan -->
+            <div class="bg-indigo-100 rounded-lg shadow-lg p-6 border-2 border-indigo-100 max-w-sm w-full card-hover side-card floating text-indigo-700" style="animation-delay: 0.6s;">
+                <div class="text-center">
+                    <div class="bg-indigo-600 text-white px-4 py-1 rounded text-xs font-bold mb-6 inline-block">
+                        ENTERPRISE PLAN
+                    </div>
+                    
+                    <div class="mb-4">
+                        <span class="text-3xl font-bold text-gray-300 line-through">12,999</span>
+                        <span class="text-lg text-gray-300">₹</span>
+                    </div>
+                    
+                    <div class="bg-red-500 text-white px-3 py-1 rounded text-sm font-bold mb-6 inline-block">
+                        24% off
+                    </div>
+                    
+                    <div class="bg-white text-indigo-600 px-6 py-4 rounded-lg mb-8">
+                        <span class="text-3xl font-bold">9,999</span>
+                        <span class="text-lg">₹</span>
+                    </div>
+                    
+                    <div class="space-y-4 mb-8 text-left text-indigo-700">
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/brain.svg" alt="brain" class="w-5 h-5 mr-3">
+                            <span>Multi-Agent Management</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/clock.svg" alt="clock" class="w-5 h-5 mr-3">
+                            <span> Customizable Reports</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <img src="assets/icons/video.svg" alt="video" class="w-5 h-5 mr-3">
+                            <span> Priority Support & SLA</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full border-2 border-indigo-600 text-indigo-700 py-2 px-4 rounded font-bold hover:bg-indigo-50 transition duration-200">
+                        GET STARTED »
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="bg-indigo-600 py-0 text-white relative">
+  <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center px-6 md:px-12 lg:px-20">
+    <!-- Left Content -->
+    <div class="flex flex-col items-center md:items-start text-center md:text-left">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Advance Fleet Tracking Solution Tracker
+      </h2>
+      <div class="flex gap-4 mt-6 items-center justify-center md:justify-start">
+        <a href="#" class="bg-white text-indigo-600 px-6 py-3 rounded-lg font-semibold shadow hover:bg-gray-100">
+          Get Started
+        </a>
+        <button class="flex items-center gap-3 text-white/90 hover:text-white w-fit">
+          <img src="assets/icons/Play.svg" alt="Play Icon">
+          <span class="font-medium">Watch how it works</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Image/Illustration -->
+    <div class="flex justify-center">
+      <img src="assets/images/tracking-user1.png" alt="Fleet Tracking Illustration" class="w-72 md:w-96">
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-gray-50 py-16 bg-white">
+  <div class="max-w-6xl mx-auto relative">
+    <h2 class="text-3xl font-extrabold text-indigo-700 mb-12 text-center">What Our Clients Say</h2>
+
+    <!-- Owl Carousel -->
+    <div class="owl-carousel">
+      <!-- Testimonial Card 1 -->
+      <div class="bg-gray-100  rounded-2xl p-8 mx-3 relative">
+      <div class="flex flex-col items-center">
+        <p class="text-gray-600 italic text-lg leading-relaxed relative">
+            <span class="text-indigo-400 text-4xl absolute -top-6 left-2">“</span>
+            This platform has completely transformed how we handle deliveries.
+            <span class="text-indigo-400 text-4xl absolute -bottom-6 right-2">”</span>
+          </p>
+          <h4 class="mt-6 font-bold text-indigo-700 text-lg">John Doe</h4>
+          <span class="text-sm text-gray-400">Logistics Manager</span>
+        </div>
+      </div>
+
+      <!-- Testimonial Card 2 -->
+      <div class="bg-gray-100  rounded-2xl p-8 mx-3 relative">
+        <div class="flex flex-col items-center">
+          <p class="text-gray-600 italic text-lg leading-relaxed relative">
+            <span class="text-indigo-400 text-4xl absolute -top-6 left-2">“</span>
+            Our team productivity has doubled since adopting this system. Highly recommend it to others!
+            <span class="text-indigo-400 text-4xl absolute -bottom-6 right-2">”</span>
+          </p>
+          <h4 class="mt-6 font-bold text-indigo-700 text-lg">Sarah Smith</h4>
+          <span class="text-sm text-gray-400">Operations Lead</span>
+        </div>
+      </div>
+
+      <!-- Testimonial Card 3 -->
+      <div class="bg-gray-100   rounded-2xl p-8 mx-3 relative">
+        <div class="flex flex-col items-center">
+          <p class="text-gray-600 italic text-lg leading-relaxed relative">
+            <span class="text-indigo-400 text-4xl absolute -top-6 left-2">“</span>
+            Customer satisfaction improved drastically thanks to instant notifications and real-time tracking.
+            <span class="text-indigo-400 text-4xl absolute -bottom-6 right-2">”</span>
+          </p>
+          <h4 class="mt-6 font-bold text-indigo-700 text-lg">Mike Johnson</h4>
+          <span class="text-sm text-gray-400">Delivery Coordinator</span>
+        </div>
+      </div>
+
+      <!-- Testimonial Card 4 -->
+      <div class="bg-gray-100  rounded-2xl p-8 mx-3 relative">
+        <div class="flex flex-col items-center">
+          
+          <p class="text-gray-600 italic text-lg leading-relaxed relative">
+            <span class="text-indigo-400 text-4xl absolute -top-6 left-2">“</span>
+            Amazing support team! They helped us integrate seamlessly into our workflow.
+            <span class="text-indigo-400 text-4xl absolute -bottom-6 right-2">”</span>
+          </p>
+          <h4 class="mt-6 font-bold text-indigo-700 text-lg">Emily Carter</h4>
+          <span class="text-sm text-gray-400">Project Manager</span>
+        </div>
+      </div>
+
+      <!-- Testimonial Card 5 -->
+      <div class="bg-gray-100  rounded-2xl p-8 mx-3 relative">
+        <div class="flex flex-col items-center">
+          <p class="text-gray-600 italic text-lg leading-relaxed relative">
+            <span class="text-indigo-400 text-4xl absolute -top-6 left-2">“</span>
+            The UI is sleek and easy to use. I can’t imagine going back to our old process.
+            <span class="text-indigo-400 text-4xl absolute -bottom-6 right-2">”</span>
+          </p>
+          <h4 class="mt-6 font-bold text-indigo-700 text-lg">David Lee</h4>
+          <span class="text-sm text-gray-400">Tech Lead</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 3: Footer -->
+<footer class="bg-white py-10 flex flex-col md:flex-row gap-10 md:gap-0 justify-between px-6 md:px-12 lg:px-20">
+
+
+
+     <!-- Logo + Description -->
+    <div class="flex flex-col h-full">
+      <div class="flex items-center space-x-3">
+        <img src="assets/logo/logo2.svg" alt="Logo" class="">
+      </div>
+      <p class="mt-3 text-sm">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis, eius.
+      </p>
+    </div>
+
+    <div class="container mx-auto px-6 md:px-12 lg:px-20 grid grid-cols-1 md:grid-cols-5 gap-8 text-gray-600 items-start">
+
+    <!-- Product -->
+    <div class="flex flex-col h-full">
+      <h3 class="font-semibold text-gray-800 mb-3">Product</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-indigo-600">Features</a></li>
+        <li><a href="#" class="hover:text-indigo-600">API</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Solutions</a></li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div class="flex flex-col h-full">
+      <h3 class="font-semibold text-gray-800 mb-3">Company</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-indigo-600">About Us</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Blog</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="flex flex-col h-full">
+      <h3 class="font-semibold text-gray-800 mb-3">Support</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-indigo-600">Support Center</a></li>
+        <li><a href="#" class="hover:text-indigo-600">System Status</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Languages</a></li>
+      </ul>
+    </div>
+
+    <!-- Follow Us -->
+    <div class="flex flex-col h-full">
+      <h3 class="font-semibold text-gray-800 mb-3">Follow Us</h3>
+      <div class="flex space-x-4">
+        <a href="#" class="w-8 h-8 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 hover:bg-indigo-200">
+          <img src="assets/social-icons/Facebook.svg" alt="Facebook Icon" class="w-8 h-8">
+        </a>
+        <a href="#" class="w-8 h-8 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 hover:bg-indigo-200">
+          <img src="assets/social-icons/Twitter.svg" alt="Twitter Icon" class="w-8 h-8">
+        </a>
+        <a href="#" class="w-8 h-8 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 hover:bg-indigo-200">
+          <img src="assets/social-icons/Instagram.svg" alt="Instagram Icon" class="w-8 h-8">
+        </a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
